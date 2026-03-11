@@ -1,0 +1,8 @@
+.venv
+.DS_Store
+# Model files
+*.caffemodel
+
+# Audio files
+*.wav
+*.mp3
